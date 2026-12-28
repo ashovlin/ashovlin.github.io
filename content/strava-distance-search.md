@@ -2,11 +2,15 @@ Title: strava-distance-search
 Date: 2020-01-28
 Category: Projects
 Authors: Alex Shovlin
-Summary: Search for runs logged in Strava within a distance range.
+Summary: (Deprecated) Search for runs logged in Strava within a distance range.
 
-[https://strava-distance-search.fly.dev/](https://strava-distance-search.fly.dev/)
+<s>https://strava-distance-search.fly.dev/</s>
 
 [<i class="fa fa-github" aria-hidden="true"></i> Source on GitHub](https://github.com/ashovlin/strava-distance-search)
+
+***2026 Update:***  
+*Strava now offers a similar feature in the mobile app search, so I'm no longer hosting this. The source is still available on GitHub.*
+<br />
 
 I use [Strava](http://strava.com) to track my running. Usually when I'm in the midst of a training plan I have a prescribed distance for each day. I have a few standbys from where I live for 3 mile, 5 mile, etc., distances but I tend to fall in a rut and repeat those over and over. 
 

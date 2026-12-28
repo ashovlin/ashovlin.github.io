@@ -2,13 +2,13 @@ Title: Duoscroll
 Date: 2017-01-28
 Category: Projects
 Authors: Alex Shovlin
-Summary: (A now deprecated) Chrome extension to fix a UX papercut on [Duolingo](http://duolingo.com).
+Summary: (Deprecated) Chrome extension to fix a UX papercut on [Duolingo](http://duolingo.com).
 
 [<s><i class="fa fa-chrome" aria-hidden="true"></i> Available on Chrome Store</s>](https://chrome.google.com/webstore/detail/duoscroll/ihjlfoeejffahddkhjelifebndoimago)
 
 [<i class="fa fa-github" aria-hidden="true"></i> Source on GitHub](https://github.com/ashovlin/duoscroll)
 
-***1/30/20 Update:***  
+***2020 Update:***  
 *I've since removed this from the Chrome Store. [Duolingo redesigned skill trees in 2018](https://making.duolingo.com/crown-levels-a-royal-redesign) which removed the "decay" concept that the extension was searching for.*
 <br />
 

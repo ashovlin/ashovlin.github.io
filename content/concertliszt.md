@@ -2,7 +2,7 @@ Title: Concert Liszt
 Date: 2020-02-05
 Category: Projects
 Authors: Alex Shovlin
-Summary: "Goodreads for live, classical music"
+Summary: Goodreads for live, classical music
 [concertliszt.com](https://www.concertliszt.com)
 
 I use Goodreads for books and Letterboxd for movies, but only a shoebox for concert ticket stubs.

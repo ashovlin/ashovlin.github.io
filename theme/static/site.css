@@ -1,0 +1,6 @@
+/* Site-specific styles, loaded after tufte.min.css */
+
+/* Keep lines of text a readable length on wide screens */
+#container {
+	max-width: 48rem;
+}

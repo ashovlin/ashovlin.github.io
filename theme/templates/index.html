@@ -2,21 +2,24 @@
 
 {% block content %}
 <h1>Alex Shovlin</h1>
+{% set posts = articles_page.object_list|selectattr("category", "equalto", "Blog")|list %}
+{% if posts %}
 <h2>Blog</h2>
 <ul>
-{% for article in articles_page.object_list %}
-	{% if article.category == "Blog" %}
-		<li><a href="{{article.url}}">{{article.title}}</a>  ({{article.date|strftime('%b. %Y') }})</li>
+{% for article in posts %}
+		<li><a href="{{article.url}}">{{article.title}}</a>  ({{article.date|strftime('%b. %Y') }})
 		{{article.summary}}
-	{% endif %}
+		</li>
 {% endfor %}
 </ul>
+{% endif %}
 <h2>Projects</h2>
 <ul>
 {% for article in articles_page.object_list %}
 	{% if article.category == "Projects" %}
-		<li><a href="{{article.url}}">{{article.title}}</a>  ({{article.date|strftime('%b. %Y') }})</li>
+		<li><a href="{{article.url}}">{{article.title}}</a>  ({{article.date|strftime('%b. %Y') }})
 		{{article.summary}}
+		</li>
 	{% endif %}
 {% endfor %}
 </ul>

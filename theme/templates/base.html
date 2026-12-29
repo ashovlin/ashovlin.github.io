@@ -4,14 +4,15 @@
 		<title>{% block title %}{{ SITENAME }}{% endblock %}</title>
 		<meta name="description" content="Alex Shovlin's personal website">
 		<link rel="stylesheet" type="text/css" href="/theme/tufte.min.css" />
+		<link rel="stylesheet" type="text/css" href="/theme/site.css" />
 		<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 	</head>
 	<body>
-		<div id="container">
+		<main id="container">
 		{% block content %}
 		{% endblock %}
-		</div>
+		</main>
 		<script data-goatcounter="https://ashovlin.goatcounter.com/count"
 		        async src="//gc.zgo.at/count.js"></script>
 	</body>
